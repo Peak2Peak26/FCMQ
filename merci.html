@@ -135,6 +135,7 @@ function sendOrderNotification() {
   try { customer = JSON.parse(localStorage.getItem('fcmq-customer') || '{}'); } catch (e) {}
 
   var templateParams = {
+    to_email: 'p2pfcmq@gmail.com, npichette@fcmq.qc.ca',
     order_id: orderId,
     orders: orders,
     customer_name: customer.name || '',
